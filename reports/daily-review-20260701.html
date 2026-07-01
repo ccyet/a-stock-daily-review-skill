@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-07-01 A股日度复盘测试</title>
+  <link rel="stylesheet" href="../designs/a-stock-data-guide/report.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">a-stock-data × 盘后复盘 Skill · 测试报告</p>
+        <h1>2026-07-01 A股日度复盘</h1>
+        <p>昨日观察点校准：本次为首次测试，没有昨日观察点可校准。</p>
+      </div>
+      <div class="hero-metric">
+        <span>核心结论</span>
+        <strong>情绪强修复，指数分化</strong>
+      </div>
+    </header>
+
+    <section class="metric-grid">
+      <div><span>涨停</span><strong>152</strong></div>
+      <div><span>炸板率</span><strong>32.7%</strong></div>
+      <div><span>最高连板</span><strong>3</strong></div>
+      <div><span>上涨/下跌</span><strong>4329 / 1145</strong></div>
+      <div><span>&gt;5% / &lt;-5%</span><strong>815 / 202</strong></div>
+      <div><span>全A成交额</span><strong>36827.97亿</strong></div>
+    </section>
+
+    <section>
+      <h2>一、市场整体状态</h2>
+      <table><thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额</th><th>振幅</th><th>分时结构</th><th>技术状态</th></tr></thead><tbody><tr><td>上证指数</td><td>4112.45</td><td><span class="up">0.44%</span></td><td>16984.88亿</td><td>1.36%</td><td>上涨但承接一般</td><td>MA5 上 / RSI 53.3 / MACD 3.38</td></tr><tr><td>深证成指</td><td>16119.17</td><td><span class="down">-0.53%</span></td><td>19615.16亿</td><td>2.12%</td><td>区间震荡</td><td>MA5 上 / RSI 56.3 / MACD 195.45</td></tr><tr><td>创业板指</td><td>4260.72</td><td><span class="down">-1.89%</span></td><td>9815.21亿</td><td>3.21%</td><td>冲高回落/收低位</td><td>MA5 下 / RSI 56.9 / MACD 103.31</td></tr><tr><td>科创50</td><td>2153.04</td><td><span class="down">-2.48%</span></td><td>2323.28亿</td><td>6.11%</td><td>冲高回落/收低位</td><td>MA5 上 / RSI 70.3 / MACD 120.53</td></tr><tr><td>A股平均股价</td><td>32.96</td><td><span class="up">0.06%</span></td><td>36827.97亿</td><td>1.91%</td><td>上涨但承接一般</td><td>分时/行情源</td></tr></tbody></table>
+      <p class="note">判断：指数端不完全同步，日内结构以收盘位置粗分；指数技术使用腾讯指数 K 线，个股技术优先使用 mootdx + stockstats。</p>
+      <h3>重点指数日内分时与 3 日小趋势</h3>
+      <table><thead><tr><th>指数</th><th>当日分时涨跌</th><th>日内结构</th><th>低/高点时间</th><th>午前/午后</th><th>收盘位置</th><th>3日趋势</th><th>3日涨跌</th><th>3日收盘路径</th></tr></thead><tbody><tr><td>上证指数</td><td><span class="up">0.44%</span></td><td>午后走弱</td><td>09:31 / 11:17</td><td>1.17% / -0.64%</td><td>45%</td><td>三日震荡上行</td><td><span class="up">0.95%</span></td><td>4074 → 4094 → 4112</td></tr><tr><td>深证成指</td><td><span class="down">-0.53%</span></td><td>午后走弱</td><td>14:39 / 10:52</td><td>0.27% / -0.96%</td><td>38%</td><td>三日横盘轮动</td><td><span class="up">1.94%</span></td><td>15813 → 16206 → 16119</td></tr><tr><td>创业板指</td><td><span class="down">-1.89%</span></td><td>午后走弱</td><td>14:39 / 10:59</td><td>-0.24% / -1.51%</td><td>28%</td><td>三日横盘轮动</td><td><span class="up">1.04%</span></td><td>4217 → 4343 → 4261</td></tr><tr><td>科创50</td><td><span class="down">-2.48%</span></td><td>早盘冲高回落</td><td>14:39 / 10:26</td><td>-0.21% / -2.12%</td><td>24%</td><td>三日高波动横盘</td><td><span class="up">1.27%</span></td><td>2126 → 2208 → 2153</td></tr><tr><td>A股平均股价</td><td><span class="up">0.06%</span></td><td>午后走弱</td><td>14:39 / 11:02</td><td>0.85% / -0.78%</td><td>43%</td><td>三日震荡上行</td><td><span class="up">2.97%</span></td><td>32 → 33 → 33</td></tr></tbody></table>
+      <p class="note">分时来自东财 trends2，3 日路径按分钟线聚合到每日收盘；收盘位置越接近 100%，说明越靠近日内高位收盘。</p>
+    </section>
+
+    <section>
+      <h2>二、市场情绪</h2>
+      <p>今日涨停 152 家、炸板 74 家、跌停 6 家；昨日涨停池 141 家，今日继续涨停约 28 家，晋级率 19.9%。连板梯队：1板:128家 / 2板:20家 / 3板:4家。</p>
+      <p>赚钱效应验证：上涨 4329 家，下跌 1145 家，涨幅超过 5% 的个股 815 家，跌幅超过 5% 的个股 202 家。</p>
+      <h3>连续 5 日情绪变化</h3>
+      <table><thead><tr><th>日期</th><th>东财涨停池</th><th>炸板</th><th>炸板率</th><th>搜狐涨停</th><th>涨停变化</th><th>上涨家数</th><th>上涨变化</th><th>下跌家数</th><th>成交额</th></tr></thead><tbody><tr><td>2026-06-25</td><td>86</td><td>31</td><td>26.5%</td><td>95</td><td>-</td><td>1231</td><td>-</td><td>4228</td><td>36192.29亿</td></tr><tr><td>2026-06-26</td><td>60</td><td>35</td><td>36.8%</td><td>73</td><td><span class="down">-22</span></td><td>790</td><td><span class="down">-441</span></td><td>4676</td><td>35757.21亿</td></tr><tr><td>2026-06-29</td><td>107</td><td>38</td><td>26.2%</td><td>127</td><td><span class="up">54</span></td><td>2469</td><td><span class="up">1679</span></td><td>2933</td><td>35395.78亿</td></tr><tr><td>2026-06-30</td><td>140</td><td>26</td><td>15.7%</td><td>172</td><td><span class="up">45</span></td><td>3054</td><td><span class="up">585</span></td><td>2364</td><td>32941.19亿</td></tr><tr><td>2026-07-01</td><td>152</td><td>74</td><td>32.7%</td><td>226</td><td><span class="up">54</span></td><td>4329</td><td><span class="up">1275</span></td><td>1145</td><td>36830.86亿</td></tr></tbody></table>
+      <p class="note">东财涨停池用于打板情绪，搜狐市场总貌用于连续上涨家数变化；两者统计口径不同，因此分列展示。</p>
+    </section>
+
+    <section>
+      <h2>三、板块强度</h2>
+      <table><thead><tr><th>排名</th><th>板块</th><th>涨跌幅</th><th>成交额</th><th>换手</th><th>涨停数</th><th>涨/跌家数</th><th>领涨</th></tr></thead><tbody><tr><td>1</td><td>化学制药</td><td><span class="up">5.57%</span></td><td>650.69亿</td><td>3.62%</td><td>8</td><td>154/5</td><td>美诺华</td></tr><tr><td>2</td><td>化学制品</td><td><span class="up">3.15%</span></td><td>890.53亿</td><td>4.22%</td><td>11</td><td>150/28</td><td>多氟多</td></tr><tr><td>3</td><td>养殖业</td><td><span class="up">6.70%</span></td><td>107.97亿</td><td>2.91%</td><td>5</td><td>22/0</td><td>益生股份</td></tr><tr><td>4</td><td>氟化工</td><td><span class="up">9.38%</span></td><td>321.61亿</td><td>7.40%</td><td>0</td><td>10/0</td><td>多氟多</td></tr><tr><td>5</td><td>快递</td><td><span class="up">7.81%</span></td><td>29.60亿</td><td>1.61%</td><td>0</td><td>4/0</td><td>圆通速递</td></tr><tr><td>6</td><td>肉鸡养殖</td><td><span class="up">7.56%</span></td><td>20.13亿</td><td>4.19%</td><td>0</td><td>8/0</td><td>益生股份</td></tr><tr><td>7</td><td>饲料</td><td><span class="up">5.12%</span></td><td>28.52亿</td><td>3.15%</td><td>3</td><td>16/1</td><td>金新农</td></tr><tr><td>8</td><td>一般零售</td><td><span class="up">3.49%</span></td><td>88.59亿</td><td>2.23%</td><td>5</td><td>56/4</td><td>浙江东日</td></tr><tr><td>9</td><td>证券Ⅱ</td><td><span class="up">4.84%</span></td><td>924.39亿</td><td>2.57%</td><td>3</td><td>49/0</td><td>华安证券</td></tr><tr><td>10</td><td>保险Ⅱ</td><td><span class="up">7.09%</span></td><td>186.31亿</td><td>0.81%</td><td>0</td><td>5/0</td><td>中国人寿</td></tr></tbody></table>
+      <h3>弱势方向</h3>
+      <table><thead><tr><th>排名</th><th>板块</th><th>涨跌幅</th><th>成交额</th><th>涨/跌家数</th><th>领涨</th></tr></thead><tbody><tr><td>1</td><td>逆变器</td><td><span class="down">-5.19%</span></td><td>303.08亿</td><td>1/8</td><td>昱能科技</td></tr><tr><td>2</td><td>通信线缆及配套</td><td><span class="down">-4.86%</span></td><td>643.50亿</td><td>3/10</td><td>神宇股份</td></tr><tr><td>3</td><td>激光设备</td><td><span class="down">-4.67%</span></td><td>368.58亿</td><td>1/9</td><td>ST逸飞</td></tr><tr><td>4</td><td>稀土</td><td><span class="down">-3.01%</span></td><td>102.87亿</td><td>0/4</td><td>北方稀土</td></tr><tr><td>5</td><td>印制电路板</td><td><span class="down">-2.50%</span></td><td>1310.75亿</td><td>10/37</td><td>四会富仕</td></tr><tr><td>6</td><td>玻纤制造</td><td><span class="down">-2.39%</span></td><td>323.88亿</td><td>2/6</td><td>山东玻纤</td></tr><tr><td>7</td><td>玻璃玻纤</td><td><span class="down">-2.28%</span></td><td>372.73亿</td><td>3/14</td><td>山东玻纤</td></tr><tr><td>8</td><td>分立器件</td><td><span class="down">-2.22%</span></td><td>557.20亿</td><td>2/16</td><td>银河微电</td></tr></tbody></table>
+      <h3>主线行业/题材日内分时与 3 日小趋势</h3>
+      <table><thead><tr><th>类型</th><th>板块</th><th>当日涨跌</th><th>成交额</th><th>涨停数</th><th>日内结构</th><th>低/高点时间</th><th>午前/午后</th><th>3日趋势</th><th>3日涨跌</th><th>3日收盘路径</th><th>领涨</th></tr></thead><tbody><tr><td>行业</td><td>化学制药<br><small>BK0465</small></td><td><span class="up">5.57%</span></td><td>650.69亿</td><td>8</td><td>探底回升</td><td>09:49 / 14:57</td><td>4.39% / 1.48%</td><td>三日高波动横盘</td><td><span class="up">4.29%</span></td><td>33305 → 32899 → 34733</td><td>美诺华</td></tr><tr><td>行业</td><td>化学制品<br><small>BK0538</small></td><td><span class="up">3.15%</span></td><td>890.53亿</td><td>11</td><td>探底回升</td><td>09:30 / 13:08</td><td>3.02% / -0.11%</td><td>三日震荡上行</td><td><span class="up">3.99%</span></td><td>32786 → 33052 → 34093</td><td>多氟多</td></tr><tr><td>行业</td><td>养殖业<br><small>BK1259</small></td><td><span class="up">6.70%</span></td><td>107.97亿</td><td>5</td><td>探底回升</td><td>09:32 / 10:50</td><td>5.56% / -0.38%</td><td>三日高波动横盘</td><td><span class="up">5.25%</span></td><td>3341 → 3296 → 3517</td><td>益生股份</td></tr><tr><td>行业</td><td>氟化工<br><small>BK1424</small></td><td><span class="up">9.38%</span></td><td>321.61亿</td><td>0</td><td>探底回升</td><td>09:30 / 13:03</td><td>6.95% / -0.67%</td><td>三日震荡上行</td><td><span class="up">12.37%</span></td><td>16360 → 16808 → 18384</td><td>多氟多</td></tr><tr><td>行业</td><td>快递<br><small>BK1489</small></td><td><span class="up">7.81%</span></td><td>29.60亿</td><td>0</td><td>探底回升</td><td>09:50 / 11:12</td><td>-0.17% / -0.26%</td><td>三日震荡上行</td><td><span class="up">10.22%</span></td><td>4878 → 4987 → 5376</td><td>圆通速递</td></tr><tr><td>行业</td><td>肉鸡养殖<br><small>BK1511</small></td><td><span class="up">7.56%</span></td><td>20.13亿</td><td>0</td><td>探底回升</td><td>09:32 / 10:50</td><td>4.38% / -0.56%</td><td>三日高波动横盘</td><td><span class="up">5.60%</span></td><td>2843 → 2791 → 3002</td><td>益生股份</td></tr><tr><td>题材</td><td>猪肉概念<br><small>BK0882</small></td><td><span class="up">6.69%</span></td><td>143.23亿</td><td>0</td><td>探底回升</td><td>09:32 / 10:51</td><td>6.75% / -0.39%</td><td>三日高波动横盘</td><td><span class="up">5.05%</span></td><td>1048 → 1032 → 1101</td><td>金新农</td></tr><tr><td>题材</td><td>鸡肉概念<br><small>BK0887</small></td><td><span class="up">6.39%</span></td><td>55.79亿</td><td>0</td><td>探底回升</td><td>09:32 / 10:50</td><td>5.16% / -0.41%</td><td>三日高波动横盘</td><td><span class="up">4.81%</span></td><td>650 → 640 → 681</td><td>益生股份</td></tr><tr><td>题材</td><td>PVDF概念<br><small>BK1012</small></td><td><span class="up">6.08%</span></td><td>406.62亿</td><td>0</td><td>探底回升</td><td>09:30 / 13:08</td><td>5.27% / -0.30%</td><td>三日震荡上行</td><td><span class="up">9.65%</span></td><td>1529 → 1580 → 1676</td><td>多氟多</td></tr><tr><td>题材</td><td>长寿药<br><small>BK0936</small></td><td><span class="up">5.23%</span></td><td>55.20亿</td><td>0</td><td>探底回升</td><td>09:32 / 14:36</td><td>3.91% / 0.90%</td><td>三日高波动横盘</td><td><span class="up">4.89%</span></td><td>1003 → 1000 → 1052</td><td>友阿股份</td></tr><tr><td>题材</td><td>单抗概念<br><small>BK0870</small></td><td><span class="up">5.14%</span></td><td>343.55亿</td><td>0</td><td>探底回升</td><td>09:49 / 13:31</td><td>4.30% / 1.14%</td><td>三日高波动横盘</td><td><span class="up">4.37%</span></td><td>1550 → 1539 → 1618</td><td>海南海药</td></tr><tr><td>题材</td><td>2026一季报预减<br><small>BK1681</small></td><td><span class="up">5.27%</span></td><td>96.66亿</td><td>0</td><td>探底回升</td><td>09:30 / 13:24</td><td>3.56% / 0.50%</td><td>三日震荡上行</td><td><span class="up">7.52%</span></td><td>1002 → 1023 → 1077</td><td>金宏气体</td></tr></tbody></table>
+      <p class="note">强度评分 = 板块涨跌幅 + 涨停数量 + 板块内上涨占比。它是复盘排序工具，不是交易信号。</p>
+    </section>
+
+    <section>
+      <h2>四、个股样本</h2>
+      <h3>主线容量票</h3>
+      <table><thead><tr><th>股票</th><th>涨跌幅</th><th>成交额</th><th>换手</th><th>5日</th><th>K线</th><th>入选原因</th></tr></thead><tbody><tr><td>京东方Ａ<br><small>000725</small></td><td><span class="up">1.04%</span></td><td>396.01亿</td><td>13.08%</td><td>24.05%</td><td>MA5上方<br><small>分时收高位 / 低点 8.31</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>澜起科技<br><small>688008</small></td><td><span class="up">1.93%</span></td><td>279.80亿</td><td>7.73%</td><td>18.54%</td><td>MA5上方<br><small>分时震荡上行 / 低点 300.00</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>长电科技<br><small>600584</small></td><td><span class="up">2.98%</span></td><td>263.27亿</td><td>13.75%</td><td>12.61%</td><td>MA5上方<br><small>分时震荡上行 / 低点 101.68</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>东方财富<br><small>300059</small></td><td><span class="up">5.25%</span></td><td>202.37亿</td><td>7.11%</td><td>6.29%</td><td>MA5上方<br><small>分时震荡上行 / 低点 20.21</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>TCL科技<br><small>000100</small></td><td><span class="up">5.15%</span></td><td>157.81亿</td><td>13.62%</td><td>26.19%</td><td>MA5上方<br><small>分时震荡上行 / 低点 5.86</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>北京君正<br><small>300223</small></td><td><span class="up">4.08%</span></td><td>154.45亿</td><td>13.89%</td><td>30.97%</td><td>MA5上方<br><small>分时震荡上行 / 低点 245.68</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>北方华创<br><small>002371</small></td><td><span class="up">5.74%</span></td><td>136.02亿</td><td>2.02%</td><td>21.46%</td><td>MA5上方<br><small>分时震荡上行 / 低点 884.56</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr><tr><td>药明康德<br><small>603259</small></td><td><span class="up">0.55%</span></td><td>135.55亿</td><td>4.55%</td><td>8.49%</td><td>MA5上方<br><small>分时收高位 / 低点 115.58</small><br><small>mootdx+stockstats</small></td><td>大成交容量票，资金参与度高</td></tr></tbody></table>
+      <h3>异动观察票</h3>
+      <table><thead><tr><th>股票</th><th>涨跌幅</th><th>成交额</th><th>换手</th><th>5日</th><th>K线</th><th>题材/原因</th></tr></thead><tbody><tr><td>多氟多<br><small>002407</small></td><td><span class="up">9.99%</span></td><td>38.93亿</td><td>6.57%</td><td>24.86%</td><td>MA5上方<br><small>分时收高位 / 低点 53.76</small><br><small>mootdx+stockstats</small></td><td>半导体级氢氟酸涨价+六氟磷酸锂+大圆柱电池</td></tr><tr><td>海南海药<br><small>000566</small></td><td><span class="up">10.02%</span></td><td>10.77亿</td><td>16.00%</td><td>22.27%</td><td>MA5上方<br><small>分时收高位 / 低点 4.77</small><br><small>mootdx+stockstats</small></td><td>创新药+脑机接口+海南自贸区+国企</td></tr><tr><td>浙江东日<br><small>600113</small></td><td><span class="up">10.01%</span></td><td>4.78亿</td><td>3.20%</td><td>22.40%</td><td>MA5上方<br><small>分时收高位 / 低点 35.18</small><br><small>mootdx+stockstats</small></td><td>农批市场+国企+回购注销</td></tr><tr><td>国华退<br><small>000004</small></td><td><span class="up">8.82%</span></td><td>0.04亿</td><td>9.11%</td><td>32.14%</td><td>MA5上方<br><small>分时横盘 / 低点 0.33</small><br><small>mootdx+stockstats</small></td><td>软件开发</td></tr><tr><td>先导基电<br><small>600641</small></td><td><span class="up">10.01%</span></td><td>54.71亿</td><td>13.60%</td><td>16.13%</td><td>MA5上方<br><small>分时收高位 / 低点 40.59</small><br><small>mootdx+stockstats</small></td><td>减持终止+铋材料+离子注入机</td></tr><tr><td>格科微<br><small>688728</small></td><td><span class="up">20.01%</span></td><td>42.98亿</td><td>7.04%</td><td>60.83%</td><td>MA5上方<br><small>分时收高位 / 低点 22.49</small><br><small>mootdx+stockstats</small></td><td>显示驱动芯片+5000万像素CIS+CMOS图像传感器</td></tr><tr><td>东方锆业<br><small>002167</small></td><td><span class="up">10.01%</span></td><td>39.66亿</td><td>21.82%</td><td>13.14%</td><td>MA5上方<br><small>分时收高位 / 低点 22.32</small><br><small>mootdx+stockstats</small></td><td>锆产品涨价+氧化锆供给缺口+固态电池</td></tr><tr><td>三美股份<br><small>603379</small></td><td><span class="up">10.00%</span></td><td>35.91亿</td><td>7.09%</td><td>20.71%</td><td>MA5上方<br><small>分时收高位 / 低点 80.99</small><br><small>mootdx+stockstats</small></td><td>氟化工+在建项目+业绩增长</td></tr></tbody></table>
+    </section>
+
+    <section>
+      <h2>五、强趋势股启动回溯</h2>
+      <p class="note">本轮使用 mootdx 日 K/分钟 K + stockstats 技术指标 + 东财涨停/炸板池做回溯；逐笔成交和资金流连续性仍未纳入。</p>
+      
+            <section class="trend-card">
+              <h4>多氟多 <small>002407</small></h4>
+              <p>启动观察：今日进入涨停池，8天4板，首次封板 09:31:30，封单 8.13亿，题材/行业为 半导体级氢氟酸涨价+六氟磷酸锂+大圆柱电池。</p>
+              <p>量价验证：近 5 日涨跌幅 24.86%，收盘位于 MA5 上方，日内炸板 1 次；技术源为 mootdx+stockstats。</p>
+              <p>失败对比：键邦股份：炸板4次，振幅12.59%，收盘涨幅-1.38%；新化股份：炸板1次，振幅11.47%，收盘涨幅8.99%</p>
+              <h5>逐日回溯</h5>
+              <table><thead><tr><th>日期</th><th>涨跌</th><th>收盘</th><th>振幅</th><th>收盘位置</th><th>成交额</th><th>回溯标记</th></tr></thead><tbody><tr><td>2026-06-22</td><td>-</td><td>42.66</td><td>9.36%</td><td>100%</td><td>79.06亿</td><td>收近高位</td></tr><tr><td>2026-06-23</td><td><span class="down">-2.02%</span></td><td>41.80</td><td>7.90%</td><td>7%</td><td>108.97亿</td><td>收近低位</td></tr><tr><td>2026-06-24</td><td><span class="up">5.86%</span></td><td>44.25</td><td>11.36%</td><td>94%</td><td>96.00亿</td><td>强阳推进、收近高位、下探回收</td></tr><tr><td>2026-06-25</td><td><span class="down">-1.04%</span></td><td>43.79</td><td>6.12%</td><td>20%</td><td>90.02亿</td><td>收近低位</td></tr><tr><td>2026-06-26</td><td><span class="down">-5.21%</span></td><td>41.51</td><td>7.60%</td><td>5%</td><td>71.95亿</td><td>短线回撤、收近低位</td></tr><tr><td>2026-06-29</td><td><span class="up">10.00%</span></td><td>45.66</td><td>0.00%</td><td>-</td><td>17.22亿</td><td>涨停/强势长阳、突破前高</td></tr><tr><td>2026-06-30</td><td><span class="up">10.01%</span></td><td>50.23</td><td>3.57%</td><td>100%</td><td>93.93亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-07-01</td><td><span class="up">9.99%</span></td><td>55.25</td><td>2.97%</td><td>100%</td><td>38.93亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr></tbody></table>
+              <h5>同板块失败票对比</h5>
+              <table><thead><tr><th>股票</th><th>样本</th><th>行业/题材</th><th>当日涨跌</th><th>炸板</th><th>振幅</th><th>3日/5日</th><th>MA5</th><th>日内承接</th><th>差异提示</th></tr></thead><tbody><tr><td>多氟多<br><small>002407</small></td><td>成功样本</td><td>半导体级氢氟酸涨价+六氟磷酸锂+大圆柱电池</td><td><span class="up">9.99%</span></td><td>1</td><td>-</td><td>33.10% / 24.86%</td><td>MA5上方</td><td>分时收高位 / 低点 53.76</td><td>封板成功并站上 MA5</td></tr><tr><td>键邦股份<br><small>603285</small></td><td>失败样本</td><td>化学制品</td><td><span class="down">-1.38%</span></td><td>4</td><td>12.59%</td><td>-10.38% / -16.90%</td><td>MA5下方</td><td>分时收低位 / 低点 43.65</td><td>炸板次数高于成功票</td></tr><tr><td>新化股份<br><small>603867</small></td><td>失败样本</td><td>化学制品</td><td><span class="up">8.99%</span></td><td>1</td><td>11.47%</td><td>-5.56% / -10.41%</td><td>MA5上方</td><td>分时收高位 / 低点 33.00</td><td>5日强度弱于成功票</td></tr></tbody></table>
+              <p class="verify">明日验证：继续封板或强于板块说明趋势延续；若跌破今日最低/回落到 MA5 下方，短线启动失败概率上升。</p>
+            </section>
+            
+            <section class="trend-card">
+              <h4>海南海药 <small>000566</small></h4>
+              <p>启动观察：今日进入涨停池，7天5板，首次封板 13:16:24，封单 0.36亿，题材/行业为 创新药+脑机接口+海南自贸区+国企。</p>
+              <p>量价验证：近 5 日涨跌幅 22.27%，收盘位于 MA5 上方，日内炸板 0 次；技术源为 mootdx+stockstats。</p>
+              <p>失败对比：海思科：炸板4次，振幅18.03%，收盘涨幅9.98%；千红制药：炸板6次，振幅12.40%，收盘涨幅9.66%</p>
+              <h5>逐日回溯</h5>
+              <table><thead><tr><th>日期</th><th>涨跌</th><th>收盘</th><th>振幅</th><th>收盘位置</th><th>成交额</th><th>回溯标记</th></tr></thead><tbody><tr><td>2026-06-22</td><td>-</td><td>3.71</td><td>5.07%</td><td>79%</td><td>1.20亿</td><td>收近高位</td></tr><tr><td>2026-06-23</td><td><span class="up">9.97%</span></td><td>4.08</td><td>8.09%</td><td>100%</td><td>1.14亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-06-24</td><td><span class="up">10.05%</span></td><td>4.49</td><td>3.92%</td><td>100%</td><td>2.23亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-06-25</td><td><span class="up">2.23%</span></td><td>4.59</td><td>14.03%</td><td>46%</td><td>7.81亿</td><td>突破前高</td></tr><tr><td>2026-06-26</td><td><span class="down">-10.02%</span></td><td>4.13</td><td>9.80%</td><td>0%</td><td>4.09亿</td><td>大跌回撤、收近低位</td></tr><tr><td>2026-06-29</td><td><span class="up">9.93%</span></td><td>4.54</td><td>14.77%</td><td>100%</td><td>4.22亿</td><td>涨停/强势长阳、收近高位、下探回收</td></tr><tr><td>2026-06-30</td><td><span class="up">9.91%</span></td><td>4.99</td><td>9.47%</td><td>100%</td><td>8.94亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-07-01</td><td><span class="up">10.02%</span></td><td>5.49</td><td>14.43%</td><td>100%</td><td>10.77亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr></tbody></table>
+              <h5>同板块失败票对比</h5>
+              <table><thead><tr><th>股票</th><th>样本</th><th>行业/题材</th><th>当日涨跌</th><th>炸板</th><th>振幅</th><th>3日/5日</th><th>MA5</th><th>日内承接</th><th>差异提示</th></tr></thead><tbody><tr><td>海南海药<br><small>000566</small></td><td>成功样本</td><td>创新药+脑机接口+海南自贸区+国企</td><td><span class="up">10.02%</span></td><td>0</td><td>-</td><td>32.93% / 22.27%</td><td>MA5上方</td><td>分时收高位 / 低点 4.77</td><td>封板成功并站上 MA5</td></tr><tr><td>海思科<br><small>002653</small></td><td>失败样本</td><td>化学制药</td><td><span class="up">9.98%</span></td><td>4</td><td>18.03%</td><td>31.44% / 25.77%</td><td>MA5上方</td><td>分时收高位 / 低点 61.01</td><td>炸板次数高于成功票</td></tr><tr><td>千红制药<br><small>002550</small></td><td>失败样本</td><td>化学制药</td><td><span class="up">9.66%</span></td><td>6</td><td>12.40%</td><td>13.88% / 4.61%</td><td>MA5上方</td><td>分时收高位 / 低点 6.06</td><td>炸板次数高于成功票</td></tr></tbody></table>
+              <p class="verify">明日验证：继续封板或强于板块说明趋势延续；若跌破今日最低/回落到 MA5 下方，短线启动失败概率上升。</p>
+            </section>
+            
+            <section class="trend-card">
+              <h4>浙江东日 <small>600113</small></h4>
+              <p>启动观察：今日进入涨停池，3天3板，首次封板 09:30:17，封单 0.42亿，题材/行业为 农批市场+国企+回购注销。</p>
+              <p>量价验证：近 5 日涨跌幅 22.40%，收盘位于 MA5 上方，日内炸板 7 次；技术源为 mootdx+stockstats。</p>
+              <p>失败对比：步步高：炸板2次，振幅11.24%，收盘涨幅6.21%；武商集团：炸板1次，振幅10.46%，收盘涨幅6.43%</p>
+              <h5>逐日回溯</h5>
+              <table><thead><tr><th>日期</th><th>涨跌</th><th>收盘</th><th>振幅</th><th>收盘位置</th><th>成交额</th><th>回溯标记</th></tr></thead><tbody><tr><td>2026-06-22</td><td>-</td><td>30.44</td><td>8.29%</td><td>12%</td><td>3.95亿</td><td>收近低位</td></tr><tr><td>2026-06-23</td><td><span class="down">-1.54%</span></td><td>29.97</td><td>10.15%</td><td>50%</td><td>6.14亿</td><td>下探回收</td></tr><tr><td>2026-06-24</td><td><span class="down">-0.50%</span></td><td>29.82</td><td>5.77%</td><td>39%</td><td>3.48亿</td><td>正常波动</td></tr><tr><td>2026-06-25</td><td><span class="down">-5.57%</span></td><td>28.16</td><td>7.88%</td><td>5%</td><td>3.31亿</td><td>短线回撤、收近低位</td></tr><tr><td>2026-06-26</td><td><span class="down">-2.63%</span></td><td>27.42</td><td>5.61%</td><td>14%</td><td>3.88亿</td><td>收近低位</td></tr><tr><td>2026-06-29</td><td><span class="up">9.99%</span></td><td>30.16</td><td>14.55%</td><td>100%</td><td>2.81亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-06-30</td><td><span class="up">10.01%</span></td><td>33.18</td><td>8.29%</td><td>100%</td><td>3.58亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr><tr><td>2026-07-01</td><td><span class="up">10.01%</span></td><td>36.50</td><td>3.98%</td><td>100%</td><td>4.78亿</td><td>涨停/强势长阳、收近高位、突破前高</td></tr></tbody></table>
+              <h5>同板块失败票对比</h5>
+              <table><thead><tr><th>股票</th><th>样本</th><th>行业/题材</th><th>当日涨跌</th><th>炸板</th><th>振幅</th><th>3日/5日</th><th>MA5</th><th>日内承接</th><th>差异提示</th></tr></thead><tbody><tr><td>浙江东日<br><small>600113</small></td><td>成功样本</td><td>农批市场+国企+回购注销</td><td><span class="up">10.01%</span></td><td>7</td><td>-</td><td>33.11% / 22.40%</td><td>MA5上方</td><td>分时收高位 / 低点 35.18</td><td>封板成功并站上 MA5</td></tr><tr><td>步步高<br><small>002251</small></td><td>失败样本</td><td>一般零售</td><td><span class="up">6.21%</span></td><td>2</td><td>11.24%</td><td>5.59% / 0.28%</td><td>MA5上方</td><td>分时震荡上行 / 低点 3.34</td><td>5日强度弱于成功票</td></tr><tr><td>武商集团<br><small>000501</small></td><td>失败样本</td><td>一般零售</td><td><span class="up">6.43%</span></td><td>1</td><td>10.46%</td><td>9.54% / 3.49%</td><td>MA5上方</td><td>分时震荡上行 / 低点 6.66</td><td>5日强度弱于成功票</td></tr></tbody></table>
+              <p class="verify">明日验证：继续封板或强于板块说明趋势延续；若跌破今日最低/回落到 MA5 下方，短线启动失败概率上升。</p>
+            </section>
+            
+    </section>
+
+    <section>
+      <h2>六、风险提示</h2>
+      <ul><li>炸板率 32.7%，说明追高资金分歧不低。</li><li>涨停 152 家，情绪偏热，次日要防高潮后分歧。</li><li>跌幅超过 5% 个股 202 家，亏钱效应没有完全消失。</li><li>弱势方向仍有板块跌幅超过 1%，轮动里存在局部退潮。</li></ul>
+    </section>
+
+    <section>
+      <h2>七、明日观察清单</h2>
+      <ol><li>情绪：若涨停维持在 100 家以上且炸板率低于 25%，说明修复继续；若炸板率升至 35% 以上，说明分歧扩大。</li><li>宽度：若上涨家数继续超过下跌家数且 >5% 个股维持高位，说明赚钱效应扩散；反之说明局部抱团。</li><li>指数：上证若继续站上 MA5，指数环境偏支持；若跌回 MA5 下方且成交缩小，反弹质量下降。</li><li>板块：观察 化学制药 涨停家数和领涨股反馈，强则主线延续，弱则转轮动。</li></ol>
+    </section>
+
+    <section>
+      <h2>数据访问问题</h2>
+      <p>数据环境：TDX 服务器 119.97.185.59:7709；stockstats 可用；pandas 3.0.3。</p>
+      <p>本次核心端点返回有效数据；个股技术指标优先使用 mootdx + stockstats，腾讯 K 线作为 fallback。</p>
+    </section>
+  </main>
+</body>
+</html>

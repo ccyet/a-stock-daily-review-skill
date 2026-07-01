@@ -1,0 +1,4 @@
+mootdx
+pandas
+requests
+stockstats

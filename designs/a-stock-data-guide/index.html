@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>a-stock-data 通俗使用说明</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <main class="page guide">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">仓库学习笔记 · simonlin1212/a-stock-data</p>
+        <h1>a-stock-data 怎么用</h1>
+        <p>它不是一个传统 Python 包，而是一个“数据 Skill”：Markdown 里写清楚每个数据源、每个端点和可直接复制执行的 Python 函数。</p>
+      </div>
+      <div class="hero-metric"><span>核心理解</span><strong>公共 helper 串 40 个端点</strong></div>
+    </header>
+
+    <section>
+      <h2>一、你可以怎么用</h2>
+      <div class="cards">
+        <article><h3>给 AI 助手当上下文</h3><p>把 <code>SKILL.md</code> 放进 Claude/Codex 的 skill 或项目上下文里，然后直接问“查 688017 估值”“今天涨停情绪怎样”。</p></article>
+        <article><h3>复制函数到脚本里跑</h3><p>需要哪个能力就复制对应代码块。东财接口先复制 <code>em_get()</code>，mootdx 先复制 <code>tdx_client()</code>。</p></article>
+        <article><h3>做投研流水线</h3><p>把行情、资金、涨跌停、研报、公告、互动易拼成自己的报告脚本。本次日/周复盘就是这种用法。</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>二、底层怎么串数据</h2>
+      <div class="flow">
+        <div>用户问题<br><small>复盘 / 估值 / 题材</small></div>
+        <span>→</span>
+        <div>公共 helper<br><small>em_get / tdx_client / get_prefix</small></div>
+        <span>→</span>
+        <div>十层数据源<br><small>行情、研报、信号、资金、公告、打板、期权、热榜</small></div>
+        <span>→</span>
+        <div>结构化聚合<br><small>表格、评分、风险、观察点</small></div>
+      </div>
+      <p>关键原则：行情/K 线优先 mootdx 和腾讯；东财只拿它独有的数据，并且所有东财请求必须走 <code>em_get()</code> 串行限流。</p>
+    </section>
+
+    <section>
+      <h2>三、复盘报告的串联方式</h2>
+      <table>
+        <thead><tr><th>复盘模块</th><th>使用端点</th><th>产出</th></tr></thead>
+        <tbody>
+          <tr><td>市场整体</td><td>腾讯指数行情 + 腾讯日 K</td><td>涨跌幅、成交额、MA/RSI/MACD、收盘位置</td></tr>
+          <tr><td>市场情绪</td><td>东财涨停/炸板/跌停/昨涨停池</td><td>涨停数、炸板率、连板高度、晋级率</td></tr>
+          <tr><td>板块强度</td><td>东财行业 clist + 涨停池行业字段</td><td>板块涨跌、涨停数、领涨股、强度评分</td></tr>
+          <tr><td>个股观察</td><td>全 A clist + 涨停揭秘 + 腾讯日 K</td><td>容量票、异动票、5日趋势、题材原因</td></tr>
+          <tr><td>风险/观察</td><td>以上指标交叉验证</td><td>只写可验证条件，不写主观喊单</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>四、排查 bug 的顺序</h2>
+      <ol>
+        <li>先看是哪一层失败：mootdx、腾讯、东财、同花顺、百度、巨潮、iwencai 不要混在一起排。</li>
+        <li>东财空数据先降频：串行、间隔大于 1 秒、带 UA/Referer。403/429 通常是风控，不要并发重试。</li>
+        <li>腾讯乱码先查编码：必须 GBK；字段索引也要按仓库里的速查表，不要把 43 当 PB。</li>
+        <li>mootdx 分钟线先查参数：必须是 <code>frequency</code>，不是 <code>category</code>；跨除权要自己处理复权。</li>
+        <li>巨潮公告查不到先查 orgId：不能硬拼 <code>gssx0{code}</code>，要走映射表。</li>
+        <li>iwencai 401 只查两件事：API Key 和 X-Claw 头。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>五、本次测试的限制</h2>
+      <p>当前环境已安装 <code>mootdx</code> 和 <code>stockstats</code>。个股技术指标优先使用通达信 K 线和 stockstats；指数与板块分时使用东财 <code>trends2</code>；若某层数据失败，报告会在数据访问问题中标注。</p>
+    </section>
+  </main>
+</body>
+</html>
